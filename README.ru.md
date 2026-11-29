@@ -116,9 +116,10 @@ https://mutefeed.onrender.com/feed?bundle=ru-tech
 
 ### Свои ключевые слова для заглушки
 
-Вы можете заглушить любую конкретную тему через параметр `&mute=`:
+Чтобы заглушить темы через параметр `&mute=`, перечислите ключевые слова через запятую. Например, `ИИ-агенты`, `дата-центры`, `чёрная пятница`.
+
 ```
-https://mutefeed.onrender.com/feed?url=https%3A%2F%2Fnews.ycombinator.com%2Frss&mute=крипта,выборы,gta6
+https://mutefeed.onrender.com/feed?url=https%3A%2F%2Fnews.ycombinator.com%2Frss&mute=%D0%98%D0%98-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%8B,%D0%B4%D0%B0%D1%82%D0%B0-%D1%86%D0%B5%D0%BD%D1%82%D1%80%D1%8B,%D1%87%D1%91%D1%80%D0%BD%D0%B0%D1%8F%20%D0%BF%D1%8F%D1%82%D0%BD%D0%B8%D1%86%D0%B0
 ```
 
 ---
