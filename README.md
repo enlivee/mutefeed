@@ -104,19 +104,19 @@ Ready-to-use filtered streams for popular publications. Subscribe directly with 
 
 ## Custom Keyword & Topic Muting
 
-Need to mute specific subjects that bother you (e.g., political drama, funding rounds, particular celebrities, or memecoins)? MuteFeed supports arbitrary keyword and phrase filtering.
+MuteFeed can mute topics using your own keywords or phrases.
 
 ### 1. In the Web UI
 - Open **[mutefeed.onrender.com](https://mutefeed.onrender.com)**.
 - Locate the **Custom Keywords** section.
-- Type any term and press <kbd>Enter</kbd> or <kbd>,</kbd> (e.g. `crypto`, `politics`, `election`, `funding`, `elon`).
+- Type any term and press <kbd>Enter</kbd> or <kbd>,</kbd> (e.g. `AI agents`, `data centers`, `Black Friday`).
 - Your clean feed URL automatically updates with the tags.
 
 ### 2. In the Proxy URL (`&mute=...`)
 Append the `&mute=` parameter (comma-separated) to any `/feed` endpoint:
 
 ```text
-https://mutefeed.onrender.com/feed?url=https://news.ycombinator.com/rss&presets=ai-slop,paywalls&mute=crypto,politics,valuation
+https://mutefeed.onrender.com/feed?url=https://news.ycombinator.com/rss&presets=ai-slop,paywalls&mute=AI%20agents,data%20centers,Black%20Friday
 ```
 
 - **Case-Insensitive**: Matches `Crypto`, `CRYPTO`, and `crypto` equally.
@@ -328,7 +328,7 @@ mutefeed clean https://news.ycombinator.com/rss > clean_hn.xml
 | `url` | `string` | Yes* | Upstream RSS, Atom, or website URL (*unless `name` is provided) |
 | `name` | `string` | Optional | Alias referencing a preconfigured feed from `config.yaml` |
 | `presets` | `string` | Optional | Comma-separated list: `paywalls,ai-slop,clickbait,crypto-hype,sponsored` |
-| `mute` | `string` | Optional | Custom keywords/topics to mute (e.g. `crypto,politics,election`) |
+| `mute` | `string` | Optional | Custom keywords/topics to mute (e.g. `AI%20agents,data%20centers,Black%20Friday`) |
 | `block` | `string` | Optional | Alias for `mute` (comma-separated keywords to mute) |
 | `block_kw` | `string` | Optional | Legacy alias for `mute` |
 | `block_domains`| `string` | Optional | Additional comma-separated domain names to mute (e.g. `spam.com`) |
